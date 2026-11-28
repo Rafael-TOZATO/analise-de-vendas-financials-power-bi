@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Analise-de-Vendas_Banner.png" alt="Analise de Vendas Banner" width="100%">
+  <img src="1795837284071.gif" alt="Visualização de Dados e Business Intelligence em Tempo Real com Power BI" title="Visualização de Dados e Business Intelligence em Tempo Real com Power BI" width="100%">
 </p>
 
 <p align="center">
