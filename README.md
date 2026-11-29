@@ -3,15 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Data%20Viz-Real--Time-0284c7?style=flat-square" alt="Visualização de Dados em Tempo Real">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="Licença MIT">
+  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/DAX-Medidas%20%26%20KPIs-0284C7?style=for-the-badge" alt="DAX">
+  <img src="https://img.shields.io/badge/Power%20Query-ETL%20%26%20Dados-1E6B3A?style=for-the-badge" alt="Power Query">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
+  <img src="https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge" alt="Licença MIT">
 </p>
 
 # Desafio de Projeto: Análise de Vendas com Power BI (Financials)
-
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
 
 Repositório desenvolvido como parte do desafio prático de Power BI da plataforma **DIO**, com foco na criação de relatórios gerenciais e interativos.
 
@@ -34,6 +33,7 @@ O projeto está dividido em páginas com os seguintes recursos implementados:
 ## 🛠️ Tecnologias e Ferramentas Utilizadas
 
 - **Microsoft Power BI Desktop:** ferramenta principal para tratamento, modelagem e construção dos visuais.
+- **Power Query & DAX:** preparação de dados, transformações e construção de métricas/indicadores.
 - **Git & GitHub:** versionamento e hospedagem do código-fonte e documentação do projeto.
 
 ## 📁 Como Acessar o Relatório
